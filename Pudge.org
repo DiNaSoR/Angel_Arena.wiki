@@ -1,0 +1,19 @@
+** Lore
+/To be determined./
+
+** Stats
+|Health|Armor|Magic Resistance|Damage|Tier|
+|0|0|0%|0|0|
+*Spell Block*: Pudge.  
+
+*Bash*: Pudge.  
+
+*Slam*: Pudge.  
+
+*Strength of the Immortal*: .  
+
+** Strategy
+Angel Arena.
+
+** Notes
+/All values are taken from base game Pudge and may not be totally accurate./
