@@ -1,12 +1,12 @@
-** Bosses
+## Bosses
 * Pudge
 * ADP 10
 * Lord of Death
 
-** Mini Bosses
+## Mini Bosses
 
-** Hiding Bosses
+## Hiding Bosses
 
-** Secret Bosses
+## Secret Bosses
 
-** Legendary Bosses
+## Legendary Bosses
